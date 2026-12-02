@@ -1,0 +1,17 @@
+{
+  "name": "assembly-line",
+  "version": "1.0.0",
+  "description": "Take a ticket or an idea all the way to shipped: grill scope, plan, build, prove, and triage at every step which passes the change needs (code and security review at low, medium or high, frontend design, a UX pass, a critic pass) and which model runs each step, asking before anything token-heavy.",
+  "author": {
+    "name": "Mike Glazebrook"
+  },
+  "repository": "https://github.com/glazebro/claude-skills",
+  "license": "MIT",
+  "keywords": ["assembly-line", "ticket-to-pr", "autonomous-workflow", "triage", "model-routing", "critic-loop", "ux-review"],
+  "skills": [
+    "./skills/assembly-line",
+    "./skills/critic-loop",
+    "./skills/visual-review",
+    "./skills/review-pr-comments"
+  ]
+}

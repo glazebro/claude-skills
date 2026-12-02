@@ -9,6 +9,11 @@
       "name": "review-kit",
       "description": "Risk-sized AI code review before you push, plus a Claude + Copilot cross-review where two different models audit each other.",
       "source": "./plugins/review-kit"
+    },
+    {
+      "name": "assembly-line",
+      "description": "Ticket or idea to shipped change, triaging at every step which review, security, design, UX and critic passes it needs and which model runs each one.",
+      "source": "./plugins/assembly-line"
     }
   ]
 }
