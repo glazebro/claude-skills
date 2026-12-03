@@ -1,6 +1,6 @@
 # claude-skills
 
-Claude Code skills, plugins and hooks I use every day to run AI agents as an engineering team: review that scales with risk, two different models checking each other, a an assembly line from ticket or idea to shipped change that triages which passes each change needs and which model runs them, and the housekeeping that keeps parallel agent sessions from stepping on each other.
+Claude Code skills, plugins and hooks I use every day to run AI agents as an engineering team: review that scales with risk, two different models checking each other, an assembly line from ticket or idea to shipped change that triages which passes each change needs and which model runs them, and the housekeeping that keeps parallel agent sessions from stepping on each other.
 
 Everything here is generic. The skills read each project's own `AGENTS.md`, `CLAUDE.md` or `CONTRIBUTING.md` for its check command, conventions and test setup, so nothing is tied to one codebase.
 
