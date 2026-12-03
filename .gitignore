@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .claude/.review-deep/
 .claude/.cross-review/
+.claude/.prompt-creator/

@@ -37,12 +37,14 @@ Install with `/plugin marketplace add glazebro/claude-skills`, then `/plugin ins
 | --------------- | ------------ |
 | `ai-bridge`     | Claude and OpenAI Codex analyze a question blind, critique and rebut each other, and the report keeps any disagreement visible instead of averaging it away. Resumable task folders, and consequential actions wait in an approvals ledger for your own yes. |
 | `cloud-handoff` | Push work in progress and brief a cloud Claude Code session to finish it, then pull it back with `/teleport`. |
+| `prompt-creator` | Hand the current plan to GitHub Copilot and have it draft a sharpened `/grill-me` interview prompt, so a second model frames the questions before you get grilled. |
 
 ## Housekeeping
 
 | Item                               | What it does |
 | ---------------------------------- | ------------ |
 | `cleanup`                          | Find and clear leftovers from parallel agent sessions: merged worktrees and branches, orphaned dev servers and container stacks, idle sessions. Asks before anything it cannot prove is safe. |
+| `clear-caches-reset`               | Reset local dev state without assuming the stack: find and delete the build and tool caches the project really uses, restart its container stack, wait for one-shot migrations, then reseed. |
 | `hooks/guard-destructive-git.sh`   | A `PreToolUse` hook that stops `rm -rf`, `git clean`, `git reset --hard`, `git checkout --` and `git restore` until the user confirms. |
 
 ## Install the skills
