@@ -119,7 +119,7 @@ Resolve each role by checking the session's available-skills list (plugin skills
 | Security review          | `security-review`                                                                                                       | One subagent reviewing the diff against the sensitive-path list                                      |
 | UX pass                  | `assembly-line:visual-review`, `visual-review`, `run`                                                                   | Run the app, capture the changed screens, review them for layout, states and accessibility           |
 | Critic pass              | A project-specific critic skill first (for example `exceptional-pass`), then `assembly-line:critic-loop`, `critic-loop` | Offer to skip; there is no cheap stand-in for a critic                                               |
-| Review comments          | `assembly-line:review-pr-comments`, `review-pr-comments`                                                                | Step 7's comment rules                                                                               |
+| Review comments          | A project skill such as `review-pr-comments`                                                                            | Step 7's comment rules                                                                               |
 | PR creation              | A project skill such as `create-pr` (with `pr-description` for the body)                                                | `gh pr create --draft --base <PR base>` with Step 7's title and body                                 |
 
 When a project-specific skill fills a role (a critic tuned to that project, a review skill with its own rules), prefer it: it knows that project's gates.

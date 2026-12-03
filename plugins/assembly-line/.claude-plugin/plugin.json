@@ -7,11 +7,18 @@
   },
   "repository": "https://github.com/glazebro/claude-skills",
   "license": "MIT",
-  "keywords": ["assembly-line", "ticket-to-pr", "autonomous-workflow", "triage", "model-routing", "critic-loop", "ux-review"],
+  "keywords": [
+    "assembly-line",
+    "ticket-to-pr",
+    "autonomous-workflow",
+    "triage",
+    "model-routing",
+    "critic-loop",
+    "ux-review"
+  ],
   "skills": [
     "./skills/assembly-line",
     "./skills/critic-loop",
-    "./skills/visual-review",
-    "./skills/review-pr-comments"
+    "./skills/visual-review"
   ]
 }

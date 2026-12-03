@@ -7,7 +7,6 @@ Take one piece of work, a tracker ticket or a plain idea, all the way to a shipp
 | `assembly-line`            | Intake, readiness triage, scope grill, plan approval, build, prove, then the passes the change needs, then delivery as a draft PR (or a direct push where the project works that way), CI watch, review comments and hand-off. |
 | `critic-loop`        | A strongest-model critic scores the real thing against the best in its class; cheaper builders fix it in non-overlapping packages; the critic re-scores until everything reaches the target. `assembly-line`'s critic pass. |
 | `visual-review`      | Drives a real, visible browser through the screens a branch changed, with captions, before-and-after screenshots and a UX findings pass. `assembly-line`'s UX pass. |
-| `review-pr-comments` | Fetches unresolved PR review threads, fixes the valid ones test-first one commit at a time, and resolves the threads. `assembly-line`'s comment step. |
 
 ## How the triage works
 

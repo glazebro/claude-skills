@@ -30,7 +30,6 @@ Install with `/plugin marketplace add glazebro/claude-skills`, then `/plugin ins
 | `assembly-line`            | Take a ticket or a plain idea to a shipped change: grill scope, plan, build, prove, deliver and watch CI. At every step it triages which passes the change needs (code and security review at none, low, medium or high, frontend design, a UX pass, a critic pass) and which model tier runs each, acting alone on confident cheap calls and asking before anything token-heavy. Replaces `ticket-to-pr`. |
 | `critic-loop`        | A strong-model critic scores the real thing against the best in its class; cheaper builders fix it in non-overlapping packages; the critic re-scores until everything reaches the target. Works on apps, features, documents and profiles. |
 | `visual-review`      | Drive a real, visible browser through the screens a branch changed, with captions, before-and-after screenshots and a UX findings pass. |
-| `review-pr-comments` | Fetch unresolved PR review threads, judge which are valid, fix the valid ones test-first one commit at a time (proving each regression test fails without the fix), and resolve the threads. |
 
 ## Agent workflows
 
@@ -43,7 +42,6 @@ Install with `/plugin marketplace add glazebro/claude-skills`, then `/plugin ins
 
 | Item                               | What it does |
 | ---------------------------------- | ------------ |
-| `rebase-and-push`                  | Rebase onto the latest default branch, walk through conflicts, and pause for review before a `--force-with-lease` push. |
 | `cleanup`                          | Find and clear leftovers from parallel agent sessions: merged worktrees and branches, orphaned dev servers and container stacks, idle sessions. Asks before anything it cannot prove is safe. |
 | `hooks/guard-destructive-git.sh`   | A `PreToolUse` hook that stops `rm -rf`, `git clean`, `git reset --hard`, `git checkout --` and `git restore` until the user confirms. |
 
